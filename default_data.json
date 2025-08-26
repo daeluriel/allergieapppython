@@ -1,0 +1,69 @@
+{
+  "personnes": [
+    {"name": "Mael", "age": 25, "description": "Developpeur test"},
+    {"name": "Sophie", "age": 25, "description": "Utilisatrice lambda"},
+    {"name": "Jean", "age": 20, "description": "Allergique aux arachides"},
+    {"name": "rostand", "age": 23, "description": "debutant web"},
+    {"name": "dkum", "age": 25, "description": "carrectere de lion"}
+  ],
+  "ingredients": [
+    {"name": "Sucre", "description": "Édulcorant"},
+    {"name": "Farine", "description": "Base pour pâtisserie"},
+    {"name": "Arachide", "description": "Légumineuse, allergène courant"},
+    {"name": "Lait", "description": "Produit laitier"},
+    {"name": "Blé", "description": "Céréale, contient du gluten"},
+    {"name": "huile rouge", "description": "Huile de palme"},
+    {"name": "sel", "description": "Assaisonnement"},
+    {"name": "koki", "description": "Légumineuse camerounaise"},
+    {"name": "feuille d'oko", "description": "Feuille pour mets africain"},
+    {"name": "nkanda", "description": "Peau de vache fumée"},
+    {"name": "plantain", "description": "Fruit tropical"},
+    {"name": "viande", "description": "Source de protéines"},
+    {"name": "huile", "description": "Huile végétale"},
+    {"name": "Beurre de cacahuete", "description": "Pâte d'arachide"}
+  ],
+  "foods": [
+    {
+      "name": "Gateau au chocolat",
+      "description": "Un gateau delicieux",
+      "ingredients": ["Farine", "Sucre", "Lait"]
+    },
+    {
+      "name": "Pain",
+      "description": "Aliment de base",
+      "ingredients": ["Farine", "Blé"]
+    },
+    {
+      "name": "koki",
+      "description": "mets camerounais a base de koki",
+      "ingredients": ["koki", "huile rouge", "sel"]
+    },
+    {
+      "name": "eru",
+      "description": "mets sud-ouest cameroun a base d'okok",
+      "ingredients": ["feuille d'oko", "huile rouge", "nkanda"]
+    },
+    {
+      "name": "condre",
+      "description": "mets ouest-cameroun a base de plantain",
+      "ingredients": ["plantain", "viande", "huile"]
+    },
+    {
+      "name": "Beurre de cacahuete",
+      "description": "Un beurre a base d'arachide",
+      "ingredients": ["Arachide", "Sucre", "sel", "huile"]
+    }
+  ],
+  "consumptions": [
+    {"personne_name": "Mael", "food_name": "Gateau au chocolat", "allergic_reaction": false, "consumption_date": "2025-06-23T08:00:00+00:00", "reaction_description": "Pas de probleme"},
+    {"personne_name": "Jean", "food_name": "Beurre de cacahuete", "allergic_reaction": true, "consumption_date": "2025-06-03T09:30:00+00:00", "reaction_description": "Gonflement des levres et difficulté a respirer"},
+    {"personne_name": "Mael", "food_name": "eru", "allergic_reaction": true, "consumption_date": "2025-05-05T09:30:00+00:00", "reaction_description": "Gonflement des levres "},
+    {"personne_name": "Mael", "food_name": "eru", "allergic_reaction": true, "consumption_date": "2025-06-05T09:30:00+00:00", "reaction_description": " difficulté a respirer"}
+  ],
+  "images": [
+    {"food_name": "Gateau au chocolat", "filename": "gateau.jpeg", "description": "Photo d'un gateau au chocolat", "url": "/api/images/download/gateau.jpeg"},
+    {"food_name": "Pain", "filename": "pain.jpeg", "description": "Photo de pain frais", "url": "/api/images/download/pain.jpeg"},
+    {"food_name": "eru", "filename": "eru3.jpeg", "description": "Photo d'un plat de eru", "url": "/api/images/download/eru3.jpeg"},
+    {"food_name": "eru", "filename": "eru2.jpeg", "description": "Photo d'un plat de eru", "url": "/api/images/download/eru2.jpeg"}
+  ]
+}
